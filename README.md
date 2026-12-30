@@ -4,7 +4,7 @@
 
 This project is a real-time voicebot built using Python and Pipecat.
 
-It acts as an admissions enquiry assistant for Vishwa Engineering College and supports conversations in English and Hindi.
+It acts as an admissions enquiry assistant for College and supports conversations in English and Hindi.
 
 ## Technologies Used
 
